@@ -1,0 +1,12 @@
+# Environment
+.env
+
+# Client data (contains stream keys)
+data/clients.json
+
+# Docker volumes
+data/*.log
+
+# Python
+__pycache__/
+*.pyc
