@@ -1,0 +1,14 @@
+# SQLite database
+restream.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment
+.env
